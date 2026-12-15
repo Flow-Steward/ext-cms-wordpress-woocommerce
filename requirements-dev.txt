@@ -3,4 +3,4 @@ pytest
 iniconfig
 packaging
 pluggy
-PyYAML
+PyYAML==6.0.5
